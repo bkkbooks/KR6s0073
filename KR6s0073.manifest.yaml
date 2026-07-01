@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6s0073/v1
+canonical_location: https://kanripo.org/bkk/KR6s0073/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勝宗十句義論
+  identifiers:
+    alt_id:
+    - T54n2138
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2138.xml
+    old_id: T54n2138
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0073_000.yaml, hash: 'sha256:cd8a7cc3aee9c97d2dee12b764c17fe7a2a54439f20595729ac13740b7dd146a'}
+  - {seq: 1, filename: KR6s0073_001.yaml, hash: 'sha256:7608cdd44f97394552bb6d77903621e1529f07a1a83b77bb85b3fe39044e8b53'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0073_001.markers.yaml, hash: 'sha256:8de3ae29e408e6f9100e5e056eda0fc4bbb7e3a08fb3553996f05f6aad951775'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0073_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4958
+  label: 勝宗十句義論一卷
+  type: juan
+  level: 1
+hash: sha256:625ce581f72e9df2baa544c081410699a18f990024e8895a9b2e92f6c081209a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
